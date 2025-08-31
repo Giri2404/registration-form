@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h2>Register</h2>
+        <form id="registrationForm" autocomplete="off">
+            <label for="name">Name</label>
+            <input type="text" id="name" />
+            <div id="nameError" class="error"></div>
+
+            <label for="email">Email</label>
+            <input type="text" id="email" />
+            <div id="emailError" class="error"></div>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" />
+            <div id="passwordError" class="error"></div>
+
+            <button id="submitBtn" type="submit" disabled>Register</button>
+        </form>
+    </div>
+    <div id="successPopup" class="popup">
+        <div class="popup-content">
+            <span id="closePopup" class="close">&times;</span>
+            <p>Registration successful!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
